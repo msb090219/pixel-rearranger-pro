@@ -9,6 +9,7 @@ class PixelRearrangerApp:
     def __init__(self, root):
         self.root = root
         self.root.title("Pixel Rearranger Pro")
+        self.root.resizable(False, False)
 
         # Load target image
         self.target_path = os.path.join(os.path.dirname(__file__), "target.JPG")
